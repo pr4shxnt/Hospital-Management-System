@@ -1,0 +1,8 @@
+[
+    {
+        "username": "admin",
+        "password": "123",
+        "name": "Prashant Adhikari",
+        "address": "Hospital HQ"
+    }
+]

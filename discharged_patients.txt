@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "first_name": "Rakesh",
+        "surname": "KC",
+        "age": 20,
+        "mobile": "1234567",
+        "postcode": "44600",
+        "symptoms": [],
+        "doctor": "Prashant Adhikari",
+        "illness_type": "Heart Attack"
+    },
+    {
+        "id": 2,
+        "first_name": "Sandesh",
+        "surname": "Ghimire",
+        "age": 17,
+        "mobile": "12345678",
+        "postcode": "44600",
+        "symptoms": [],
+        "doctor": "None",
+        "illness_type": "Severe Headache"
+    },
+    {
+        "id": 3,
+        "first_name": "Rakesh",
+        "surname": "KC",
+        "age": 20,
+        "mobile": "978328763287",
+        "postcode": "44600",
+        "symptoms": [],
+        "doctor": "Prashant Adhikari",
+        "illness_type": "Neuron Cancer"
+    },
+    {
+        "id": 4,
+        "first_name": "Prashant",
+        "surname": "Adhikari",
+        "age": 19,
+        "mobile": "56789876",
+        "postcode": "44600",
+        "symptoms": [],
+        "doctor": "Joe Smith",
+        "illness_type": "Gynaecology councelling"
+    }
+]

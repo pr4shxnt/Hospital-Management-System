@@ -1,0 +1,8 @@
+[
+    {
+        "id": 2,
+        "first_name": "Joe",
+        "surname": "Smith",
+        "speciality": "Gynaecology"
+    }
+]
