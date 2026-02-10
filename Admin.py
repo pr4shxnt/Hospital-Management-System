@@ -54,7 +54,6 @@ class Admin:
     @staticmethod
     def load_admins():
         if not os.path.exists('admins.txt'):
-            # Return default admin if file doesn't exist
             return [Admin('admin', '123', 'Default Admin')]
         try:
             with open('admins.txt', 'r') as f:
